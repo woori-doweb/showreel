@@ -132,6 +132,8 @@ Korean fonts (Pretendard and Google Fonts families, all SIL OFL) are copied from
 
 ## Installation
 
+> **Using Codex?** This fork includes a separate [Codex skill](.agents/skills/showreel/SKILL.md). Open this repository as a Codex workspace and invoke `$showreel`. For another project, copy the entire `.agents/skills/showreel` directory into that project at the same path. See the [Codex workflow](.agents/skills/showreel/references/workflow.md) for prerequisites and production checks. The steps below are for Claude Code.
+
 **1. Clone into your Claude Code skills folder**
 
 ```bash
