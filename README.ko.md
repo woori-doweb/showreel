@@ -124,7 +124,7 @@ flowchart LR
 
 ## 설치
 
-> **Codex에서 사용하려면:** 이 포크에는 [Codex용 스킬](.agents/skills/showreel/SKILL.md)이 별도로 있습니다. 이 저장소를 Codex 작업공간으로 열고 `$showreel`을 입력하세요. 다른 프로젝트에서 쓰려면 `.agents/skills/showreel` 폴더 전체를 해당 프로젝트의 같은 경로에 복사하세요. 실행 환경과 제작 검수는 [Codex 운영 매뉴얼](.agents/skills/showreel/references/workflow.md)을 참고하세요. 아래는 Claude Code 설치 절차입니다.
+> **Codex에서 사용하려면:** 이 포크에는 [Codex용 스킬](.agents/skills/showreel/SKILL.md)이 별도로 있습니다. 이 저장소를 Codex 작업공간으로 열고 `$showreel`을 입력하세요. 다른 프로젝트에서 쓰려면 `.agents/skills/showreel` 폴더 전체를 해당 프로젝트의 같은 경로에 복사하세요. [Codex 빠른 시작·지원 현황·샘플](.agents/skills/showreel/references/usage.md)과 [전체 운영 매뉴얼](.agents/skills/showreel/references/workflow.md)을 참고하세요. 아래는 Claude Code 설치 절차입니다.
 
 **1. Claude Code 스킬 폴더에 내려받기**
 
